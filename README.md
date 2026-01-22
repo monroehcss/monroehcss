@@ -2,7 +2,7 @@
 
 ### Cytometry In R - Starter Questions
 
-Whatever the information you want to include to your public profile. See the README for [monroehcss]_(https://github.com/dashboard)_ and [Atsuko Matsunaga]_()_ for examples. 
+Whatever the information you want to include to your public profile. See the README for [monroehcss]_()_  for examples. 
 
 - My Favorite Fluorophore/Metal-Isotope: Spark Blue 550
 
